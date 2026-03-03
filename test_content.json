@@ -1,0 +1,97 @@
+{
+    "personal": {
+        "name": "Akshay Gupta",
+        "location": "Mountain View, CA",
+        "phone": "201-423-5616",
+        "email": "akkiannu@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/akshay-gupta-stevens/",
+        "website": "https://akshayg26.vercel.app/"
+    },
+    "summary": {
+        "tagline": "Vision-driven candidate with exemplary record of data science and analytics leadership",
+        "text": "Data-driven analytics professional with 7+ years of experience applying advanced data science and analytics to solve business-critical problems. Skilled at transforming complex datasets into clear strategies that drive growth, retention, and customer insights. Proven record of increasing client acquisition (5% YoY growth using credit bureau datasets—the first in 8 years) and retention (0.7% YoY lift through promo and lifecycle strategy). Equally adept at building solutions hands-on (Python, SQL, ML models) and guiding cross-functional teams to measurable impact."
+    },
+    "core_competencies": [
+        ["Customer Acquisition & Retention Analytics", "Predictive Modeling (CLV, Churn, NLP, ML)", "Data Visualization & Storytelling (Power BI, Tableau)"],
+        ["Marketing Strategy & Campaign Optimization", "Experimentation & A/B Testing", "CRM & Digital Marketing Analytics"],
+        ["Cross-Functional Leadership & Stakeholder Management", "", ""]
+    ],
+    "experience": [
+        {
+            "company": "Jackson Hewitt Tax Services",
+            "location": "Jersey City, NJ",
+            "tenure": "November 2020 – Present",
+            "roles": [
+                {"title": "Sr. Analytics Manager, Marketing Analytics", "dates": "June 2025 - Present"},
+                {"title": "Analytics Manager, Marketing Analytics", "dates": "November 2022 – June 2025"},
+                {"title": "Analytics Manager, Data Science", "dates": "December 2021 – November 2022"},
+                {"title": "Sr. Business Analyst, Data Science", "dates": "November 2020 – December 2021"}
+            ],
+            "bullets": [
+                "Built and deployed CLV & churn models (Python, CatBoost, SQL) saving the organization $3M+ through optimized customer targeting.",
+                "Created nationwide KPI dashboards in Power BI (PowerBI, SQL) for 5,000+ offices, enabling real-time decision-making at both local and executive levels.",
+                "Launched competitor pricing web scraper (Python) that boosted new client acquisition by 5% through dynamic pricing strategy.",
+                "Led retention and promo strategy (Python, SQL) that increased YoY client retention by 0.7%, reversing multi-year declines.",
+                "Developed prospecting audiences (Python, Pandas, SciKit) using credit bureau datasets, driving 5% new client growth—the first YoY gain in 8 years.",
+                "Implemented customer segmentation via factor analysis (Python, SQL, SciKit), shaping national marketing strategy and channel mix.",
+                "Designed CRM execution framework across Eloqua and Twilio, managing end-to-end campaign activations and performance tracking.",
+                "Optimized marketing campaign performance by 15% in six months, through A/B testing, targeting refinements, and performance analytics."
+            ]
+        },
+        {
+            "company": "Deloitte & Touche LLP",
+            "location": "New York, NY",
+            "tenure": "February 2019 – September 2020",
+            "roles": [
+                {"title": "Data Analyst / Operations & Risk Analytics Consultant", "dates": "February 2019 – September 2020"}
+            ],
+            "bullets": [
+                "Developed an NLP model (Python, SpaCy) to extract attributes from operations frameworks, reducing manual workload by 25%.",
+                "Led data acquisition/mining for Fortune 500 clients, improving vendor compliance assessments.",
+                "Partnered with Fortune 50 regulatory teams to streamline high-risk compliance reporting."
+            ]
+        },
+        {
+            "company": "Regeneron Pharmaceuticals",
+            "location": "Tarrytown, NY",
+            "tenure": "June 2018 – December 2018",
+            "roles": [
+                {"title": "Healthcare Data Analytics Intern", "dates": "June 2018 – December 2018"}
+            ],
+            "bullets": [
+                "Supported migration of legacy systems to AWS RedShift, enabling scalable data access.",
+                "Executed ETL pipelines to clean and transfer health data across systems.",
+                "Presented project updates directly to the CIO."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Continued Education – Machine Learning for Business",
+            "institution": "Stanford University",
+            "location": "Stanford, CA"
+        },
+        {
+            "degree": "Master of Engineering in Engineering Management (Data Science concentration)",
+            "institution": "Stevens Institute of Technology",
+            "location": "Hoboken, NJ"
+        },
+        {
+            "degree": "MBA in Marketing, Business Intelligence & Technology Management",
+            "institution": "Narsee Monjee Institute of Management Studies",
+            "location": "Mumbai, India"
+        }
+    ],
+    "certifications": [
+        "AWS Certified Cloud Practitioner, 2024",
+        "Data Analyst Nanodegree, Udacity, 2020",
+        "Data Science Certification, Data Incubator, 2020"
+    ],
+    "technical_proficiencies": [
+        {"category": "Programming & Data Science", "skills": "Python, SQL, R, SAS, Scikit-learn, Pandas, NLP, Machine Learning, Statistical Modeling, A/B Testing"},
+        {"category": "Business Intelligence & Visualization", "skills": "Power BI, Tableau, Excel (Advanced), QlikSense"},
+        {"category": "Cloud & Data Platforms", "skills": "AWS (Cloud Practitioner, Solutions Architect in progress), Redshift, ETL Pipelines"},
+        {"category": "Marketing & CRM Tools", "skills": "Eloqua, Twilio, Digital Analytics, Segmentation, Campaign Optimization"},
+        {"category": "Other Tools", "skills": "Jira, Confluence, Git, Microsoft Office Suite"}
+    ]
+}

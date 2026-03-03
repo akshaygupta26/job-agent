@@ -1,0 +1,540 @@
+# ============================================================
+# EXPERIENCE BANK — Akshay Gupta
+# ============================================================
+# This is your master inventory. It contains MORE than what
+# fits on a one-page resume. The resume tailorer agent will
+# select, rewrite, and rank entries based on each JD.
+#
+# HOW TO MAINTAIN:
+#   - Add new entries under the relevant section
+#   - Tag liberally with skills — the agent matches on these
+#   - Add alternate phrasings in 'variations' when you think
+#     of different ways to frame the same achievement
+#   - Keep metrics/numbers in the 'metrics' field
+# ============================================================
+
+personal:
+  name: "Akshay Gupta"
+  location: "Mountain View, CA"
+  phone: "201-423-5616"
+  email: "akkiannu@gmail.com"
+  linkedin: "https://www.linkedin.com/in/akshay-gupta-stevens/"
+  website: "https://akshayg26.vercel.app/"
+
+professional_summary:
+  base: >
+    Data-driven analytics professional with 7+ years of experience
+    applying advanced data science and analytics to solve business-critical
+    problems. Skilled at transforming complex datasets into clear strategies
+    that drive growth, retention, and customer insights. Proven record of
+    increasing client acquisition (5% YoY growth using credit bureau
+    datasets—the first in 8 years) and retention (0.7% YoY lift through
+    promo and lifecycle strategy). Equally adept at building solutions
+    hands-on (Python, SQL, ML models) and guiding cross-functional teams
+    to measurable impact.
+  tagline: "Vision-driven candidate with exemplary record of data science and analytics leadership"
+  # The agent will rewrite the summary to match JD tone and keywords.
+  # These are keyword pools it can draw from:
+  keyword_pools:
+    leadership: ["analytics leadership", "cross-functional leadership", "stakeholder management", "team leadership", "people management"]
+    technical: ["machine learning", "predictive modeling", "statistical modeling", "data science", "advanced analytics", "data engineering"]
+    business: ["business strategy", "revenue growth", "customer insights", "marketing analytics", "growth strategy", "P&L impact"]
+    domain: ["ad tech", "fintech", "healthcare", "tax services", "consulting", "financial services", "digital marketing"]
+
+core_competencies:
+  # These are grouped by category. The agent picks the most relevant ones per JD.
+  - category: "Analytics & Strategy"
+    skills:
+      - "Customer Acquisition & Retention Analytics"
+      - "Marketing Strategy & Campaign Optimization"
+      - "Business Analytics & KPI Development"
+      - "Revenue & Growth Analytics"
+      - "Pricing Analytics & Competitive Intelligence"
+
+  - category: "Data Science & Modeling"
+    skills:
+      - "Predictive Modeling (CLV, Churn, NLP, ML)"
+      - "Customer Segmentation & Factor Analysis"
+      - "Experimentation & A/B Testing"
+      - "Statistical Modeling & Inference"
+      - "NLP & Text Analytics"
+      - "Classification & Regression Models"
+
+  - category: "Visualization & Communication"
+    skills:
+      - "Data Visualization & Storytelling (Power BI, Tableau)"
+      - "Executive Reporting & Dashboarding"
+      - "Cross-Functional Leadership & Stakeholder Management"
+
+  - category: "Marketing & CRM"
+    skills:
+      - "CRM & Digital Marketing Analytics"
+      - "Campaign Activation & Performance Tracking"
+      - "Audience Development & Targeting"
+      - "Marketing Mix Modeling"
+
+# ============================================================
+# PROFESSIONAL EXPERIENCE
+# ============================================================
+# Each bullet is a separate entry with:
+#   - raw: the original bullet text
+#   - skills: tags the agent uses for matching
+#   - metrics: quantified impact (for ranking high-impact items)
+#   - variations: alternate phrasings you pre-write or the agent generates
+# ============================================================
+
+experience:
+  - company: "Jackson Hewitt Tax Services"
+    location: "Jersey City, NJ"
+    tenure: "November 2020 – Present"
+    roles:
+      - title: "Sr. Analytics Manager, Marketing Analytics"
+        dates: "June 2025 – Present"
+      - title: "Analytics Manager, Marketing Analytics"
+        dates: "November 2022 – June 2025"
+      - title: "Analytics Manager, Data Science"
+        dates: "December 2021 – November 2022"
+      - title: "Sr. Business Analyst, Data Science"
+        dates: "November 2020 – December 2021"
+
+    bullets:
+      - id: "jh-clv-churn"
+        raw: >
+          Built and deployed CLV & churn models (Python, CatBoost, SQL)
+          saving the organization $3M+ through optimized customer targeting.
+        skills: ["python", "machine learning", "catboost", "sql", "predictive modeling", "clv", "churn", "customer targeting", "cost savings"]
+        metrics:
+          savings: "$3M+"
+          model_type: "CLV & churn"
+        variations:
+          data_science_focus: >
+            Designed and productionized customer lifetime value and churn
+            prediction models using CatBoost and Python, driving $3M+ in
+            cost savings through precision targeting.
+          business_focus: >
+            Delivered $3M+ in organizational savings by building predictive
+            models that identified high-risk churn customers and optimized
+            retention spend allocation.
+          ml_engineering_focus: >
+            Engineered end-to-end ML pipeline for CLV and churn prediction
+            (Python, CatBoost, SQL), from feature engineering through
+            deployment, generating $3M+ in measurable savings.
+
+      - id: "jh-dashboards"
+        raw: >
+          Created nationwide KPI dashboards in Power BI (PowerBI, SQL)
+          for 5,000+ offices, enabling real-time decision-making at both
+          local and executive levels.
+        skills: ["power bi", "sql", "dashboarding", "kpi", "data visualization", "business intelligence", "reporting", "executive reporting"]
+        metrics:
+          scale: "5,000+ offices"
+          scope: "nationwide"
+        variations:
+          bi_focus: >
+            Architected enterprise-wide Power BI dashboards serving 5,000+
+            office locations, translating complex data into actionable KPIs
+            for local managers and C-suite executives.
+          analytics_focus: >
+            Designed and maintained real-time KPI dashboards (Power BI, SQL)
+            across 5,000+ locations, enabling data-driven decision-making
+            from frontline operations to executive leadership.
+
+      - id: "jh-web-scraper"
+        raw: >
+          Launched competitor pricing web scraper (Python) that boosted
+          new client acquisition by 5% through dynamic pricing strategy.
+        skills: ["python", "web scraping", "competitive intelligence", "pricing strategy", "automation", "client acquisition", "data engineering"]
+        metrics:
+          acquisition_lift: "5%"
+          method: "dynamic pricing"
+        variations:
+          engineering_focus: >
+            Built automated competitor pricing intelligence system (Python
+            web scraping) that informed dynamic pricing strategy, driving
+            5% new client acquisition growth.
+          strategy_focus: >
+            Developed competitive pricing intelligence capability through
+            automated web scraping, enabling dynamic pricing strategy that
+            increased new client acquisition by 5%.
+
+      - id: "jh-retention"
+        raw: >
+          Led retention and promo strategy (Python, SQL) that increased
+          YoY client retention by 0.7%, reversing multi-year declines.
+        skills: ["python", "sql", "retention", "customer analytics", "marketing strategy", "promotion strategy", "lifecycle marketing"]
+        metrics:
+          retention_lift: "0.7% YoY"
+          context: "reversed multi-year declines"
+        variations:
+          marketing_focus: >
+            Architected end-to-end retention and promotional strategy using
+            customer analytics (Python, SQL), lifting YoY retention by 0.7%
+            and reversing a multi-year decline trend.
+          data_science_focus: >
+            Applied predictive analytics and customer segmentation (Python, SQL)
+            to design targeted retention campaigns, achieving 0.7% YoY retention
+            improvement after years of decline.
+
+      - id: "jh-prospecting"
+        raw: >
+          Developed prospecting audiences (Python, Pandas, SciKit) using
+          credit bureau datasets, driving 5% new client growth—the first
+          YoY gain in 8 years.
+        skills: ["python", "pandas", "scikit-learn", "audience development", "credit bureau data", "prospecting", "customer acquisition", "third-party data"]
+        metrics:
+          growth: "5% new client growth"
+          context: "first YoY gain in 8 years"
+        variations:
+          data_science_focus: >
+            Built ML-driven prospecting models (Python, Scikit-learn) on
+            credit bureau datasets to identify high-propensity prospects,
+            driving 5% new client growth—the company's first YoY gain in
+            8 years.
+          marketing_focus: >
+            Pioneered use of credit bureau data for audience development,
+            building lookalike models that delivered 5% new client acquisition
+            growth—breaking an 8-year plateau.
+          ad_tech_focus: >
+            Developed data-driven audience segments using third-party credit
+            bureau data and ML models (Python, Scikit-learn), achieving 5%
+            new client acquisition—the first positive YoY growth in 8 years.
+
+      - id: "jh-segmentation"
+        raw: >
+          Implemented customer segmentation via factor analysis (Python,
+          SQL, SciKit), shaping national marketing strategy and channel mix.
+        skills: ["python", "sql", "scikit-learn", "segmentation", "factor analysis", "unsupervised learning", "marketing strategy", "channel mix"]
+        metrics:
+          scope: "national marketing strategy"
+        variations:
+          data_science_focus: >
+            Designed customer segmentation framework using factor analysis
+            and clustering (Python, Scikit-learn), directly informing
+            national marketing strategy and media channel allocation.
+          marketing_focus: >
+            Led customer segmentation initiative using advanced analytics
+            (factor analysis, clustering), reshaping national marketing
+            strategy and optimizing channel mix decisions.
+
+      - id: "jh-crm"
+        raw: >
+          Designed CRM execution framework across Eloqua and Twilio,
+          managing end-to-end campaign activations and performance tracking.
+        skills: ["crm", "eloqua", "twilio", "campaign management", "marketing operations", "martech", "campaign activation", "performance tracking"]
+        metrics:
+          tools: "Eloqua, Twilio"
+          scope: "end-to-end"
+        variations:
+          martech_focus: >
+            Architected CRM execution framework integrating Eloqua and
+            Twilio, managing multi-channel campaign activation, audience
+            orchestration, and performance measurement.
+          ops_focus: >
+            Built and operationalized CRM campaign framework (Eloqua, Twilio),
+            owning end-to-end campaign lifecycle from audience selection
+            through performance reporting.
+
+      - id: "jh-ab-testing"
+        raw: >
+          Optimized marketing campaign performance by 15% in six months,
+          through A/B testing, targeting refinements, and performance analytics.
+        skills: ["a/b testing", "experimentation", "marketing optimization", "performance analytics", "campaign optimization", "statistical testing"]
+        metrics:
+          improvement: "15%"
+          timeframe: "six months"
+        variations:
+          experimentation_focus: >
+            Drove 15% improvement in marketing campaign performance within
+            six months by designing and executing A/B testing frameworks,
+            refining targeting logic, and implementing performance analytics.
+          analytics_focus: >
+            Improved campaign ROI by 15% in six months through rigorous
+            A/B testing, audience targeting optimization, and data-driven
+            performance analytics.
+
+      - id: "jh-fraud-audit"
+        raw: >
+          Built franchise audit tool (Python, SQL, Placekey API, Google Locations)
+          integrating IRS ERO data with internal records to detect fraudulent
+          franchises, saving the company ~$2M through early fraud identification.
+        skills: ["python", "sql", "api integration", "fraud detection", "data engineering", "geospatial data", "placekey", "google locations api", "irs data", "anomaly detection", "compliance", "audit"]
+        metrics:
+          savings: "~$2M"
+          data_sources: "IRS ERO data, internal records, Placekey, Google Locations"
+        variations:
+          data_engineering_focus: >
+            Engineered fraud detection pipeline (Python, SQL) integrating
+            IRS ERO public data with internal franchise records via Placekey
+            and Google Locations APIs, identifying discrepancies in reported
+            vs. actual return volumes and saving ~$2M in fraud-related losses.
+          analytics_focus: >
+            Developed automated audit tool to detect franchisee fraud by
+            reconciling IRS-published ERO data against internal records,
+            using geospatial matching (Placekey, Google Locations) to link
+            entities—resulting in ~$2M savings from early fraud identification.
+          compliance_focus: >
+            Built compliance monitoring system (Python, SQL) that cross-references
+            IRS ERO filings with internal data using location intelligence APIs,
+            flagging anomalous franchises for investigation and preventing
+            ~$2M in potential losses.
+          technical_focus: >
+            Designed and deployed ETL pipeline integrating multiple data sources
+            (IRS ERO records, Google Locations API, Placekey) with internal
+            databases to automate franchise fraud detection, driving ~$2M in
+            cost avoidance.
+
+  - company: "Deloitte & Touche LLP"
+    location: "New York, NY"
+    tenure: "February 2019 – September 2020"
+    roles:
+      - title: "Data Analyst / Operations & Risk Analytics Consultant"
+        dates: "February 2019 – September 2020"
+
+    bullets:
+      - id: "deloitte-nlp"
+        raw: >
+          Developed an NLP model (Python, SpaCy) to extract attributes from
+          operations frameworks, reducing manual workload by 25%.
+        skills: ["python", "nlp", "spacy", "text extraction", "automation", "operations analytics", "unstructured data"]
+        metrics:
+          efficiency_gain: "25% workload reduction"
+        variations:
+          ml_focus: >
+            Built NLP pipeline (Python, SpaCy) for automated attribute
+            extraction from unstructured operations documents, reducing
+            manual processing effort by 25%.
+          consulting_focus: >
+            Developed automated text analytics solution (NLP, SpaCy) that
+            extracted key attributes from operations frameworks, cutting
+            manual review workload by 25% for client delivery teams.
+
+      - id: "deloitte-data-mining"
+        raw: >
+          Led data acquisition/mining for Fortune 500 clients, improving
+          vendor compliance assessments.
+        skills: ["data mining", "data acquisition", "compliance", "vendor management", "fortune 500", "consulting", "risk analytics"]
+        metrics:
+          client_tier: "Fortune 500"
+        variations:
+          analytics_focus: >
+            Led data acquisition and mining initiatives for Fortune 500
+            clients, building datasets that improved vendor compliance
+            assessment accuracy and coverage.
+          risk_focus: >
+            Managed end-to-end data acquisition pipelines for Fortune 500
+            risk and compliance engagements, enhancing vendor assessment
+            capabilities through structured data mining.
+
+      - id: "deloitte-compliance"
+        raw: >
+          Partnered with Fortune 50 regulatory teams to streamline
+          high-risk compliance reporting.
+        skills: ["stakeholder management", "compliance", "regulatory", "risk", "fortune 50", "cross-functional", "reporting"]
+        metrics:
+          client_tier: "Fortune 50"
+        variations:
+          leadership_focus: >
+            Collaborated with Fortune 50 regulatory stakeholders to redesign
+            and streamline high-risk compliance reporting workflows.
+          analytics_focus: >
+            Partnered with regulatory teams at Fortune 50 clients to automate
+            and streamline high-risk compliance reporting processes.
+
+  - company: "Regeneron Pharmaceuticals"
+    location: "Tarrytown, NY"
+    tenure: "June 2018 – December 2018"
+    roles:
+      - title: "Healthcare Data Analytics Intern"
+        dates: "June 2018 – December 2018"
+
+    bullets:
+      - id: "regen-aws"
+        raw: >
+          Supported migration of legacy systems to AWS RedShift, enabling
+          scalable data access.
+        skills: ["aws", "redshift", "cloud migration", "data engineering", "data infrastructure", "healthcare data"]
+        metrics:
+          platform: "AWS RedShift"
+        variations:
+          cloud_focus: >
+            Contributed to enterprise cloud migration from legacy systems
+            to AWS Redshift, enabling scalable and performant data access
+            for analytics teams.
+
+      - id: "regen-etl"
+        raw: >
+          Executed ETL pipelines to clean and transfer health data across systems.
+        skills: ["etl", "data pipelines", "data engineering", "data quality", "healthcare data", "data migration"]
+        metrics: {}
+        variations:
+          engineering_focus: >
+            Designed and executed ETL pipelines for healthcare data migration,
+            ensuring data quality and integrity across source and target systems.
+
+      - id: "regen-cio"
+        raw: >
+          Presented project updates directly to the CIO.
+        skills: ["executive communication", "stakeholder management", "presentation", "leadership"]
+        metrics:
+          audience: "CIO"
+        variations:
+          leadership_focus: >
+            Delivered project status updates and technical findings directly
+            to the CIO, demonstrating ability to translate technical work
+            for executive audiences.
+
+# ============================================================
+# EDUCATION
+# ============================================================
+
+education:
+  - institution: "Stanford University"
+    location: "Stanford, CA"
+    degree: "Continued Education – Machine Learning for Business"
+    concentration: null
+    tags: ["machine learning", "stanford", "executive education"]
+
+  - institution: "Stevens Institute of Technology"
+    location: "Hoboken, NJ"
+    degree: "Master of Engineering in Engineering Management"
+    concentration: "Data Science"
+    tags: ["data science", "engineering management", "masters", "stem"]
+
+  - institution: "Narsee Monjee Institute of Management Studies"
+    location: "Mumbai, India"
+    degree: "MBA in Marketing, Business Intelligence & Technology Management"
+    concentration: null
+    tags: ["mba", "marketing", "business intelligence", "technology management"]
+
+# ============================================================
+# CERTIFICATIONS
+# ============================================================
+
+certifications:
+  - name: "AWS Certified Cloud Practitioner"
+    year: 2024
+    tags: ["aws", "cloud", "certification"]
+
+  - name: "Data Analyst Nanodegree"
+    issuer: "Udacity"
+    year: 2020
+    tags: ["data analytics", "certification"]
+
+  - name: "Data Science Certification"
+    issuer: "Data Incubator"
+    year: 2020
+    tags: ["data science", "certification"]
+
+# ============================================================
+# TECHNICAL PROFICIENCIES
+# ============================================================
+
+technical_proficiencies:
+  - category: "Programming & Data Science"
+    skills: ["Python", "SQL", "R", "SAS", "Scikit-learn", "Pandas", "NLP", "Machine Learning", "Statistical Modeling", "A/B Testing"]
+
+  - category: "Business Intelligence & Visualization"
+    skills: ["Power BI", "Tableau", "Excel (Advanced)", "QlikSense"]
+
+  - category: "Cloud & Data Platforms"
+    skills: ["AWS (Cloud Practitioner, Solutions Architect in progress)", "Redshift", "ETL Pipelines"]
+
+  - category: "Marketing & CRM Tools"
+    skills: ["Eloqua", "Twilio", "Digital Analytics", "Segmentation", "Campaign Optimization"]
+
+  - category: "Other Tools"
+    skills: ["Jira", "Confluence", "Git", "Microsoft Office Suite"]
+
+  # OVERFLOW SKILLS — things you know but aren't on your current resume.
+  # Add skills here as you learn them or realize they're missing.
+  # The agent will pull from these when a JD calls for them.
+  - category: "Unlisted / Overflow"
+    skills:
+      - "Google Analytics"
+      - "BigQuery"
+      - "Looker"
+      - "dbt"
+      - "Airflow"
+      - "Docker"
+      - "Spark"
+      - "PySpark"
+      - "Hadoop"
+      - "Selenium"
+      - "Chrome Extension Development"
+      - "JavaScript"
+      - "DOM Scraping"
+      # Add more as needed — be honest, only list what you can speak to
+
+# ============================================================
+# PERSONAL PROJECTS
+# ============================================================
+# Side projects demonstrate initiative, technical breadth, and
+# product thinking. The agent can include these when a JD values
+# entrepreneurship, side projects, or specific technical skills.
+# ============================================================
+
+projects:
+  - id: "reward-maximizer"
+    name: "Reward Maximizer"
+    status: "Submitted to Chrome Web Store — pending review"
+    description: >
+      Chrome extension that aggregates credit card reward offers from
+      multiple bank portals to help users maximize cashback and points
+      when shopping online.
+    tech_stack: ["JavaScript", "Chrome Extension APIs", "DOM Scraping", "Local Storage"]
+    integrations: ["Amex", "Chase", "Citi", "Capital One", "Discover", "Bank of America", "US Bank", "Rakuten"]
+    features:
+      - "Merchant banner alerts when visiting sites with available offers"
+      - "Point value calculations across multiple cards"
+      - "CSV/JSON export for tracking"
+      - "Reward stacking recommendations (card-linked offers + cashback portals)"
+    target_market: "Credit card churning community (r/churning), personal finance enthusiasts"
+    monetization: "Affiliate partnerships (Rakuten, TopCashback, Capital One Shopping), premium subscription planned"
+    skills: ["javascript", "chrome extensions", "web scraping", "dom manipulation", "product development", "fintech", "consumer product", "api integration"]
+    variations:
+      product_focus: >
+        Built and launched Reward Maximizer, a Chrome extension aggregating credit card
+        offers from 8+ bank portals to help users maximize cashback and points.
+        Submitted to Chrome Web Store with planned affiliate monetization and
+        premium subscription features.
+      technical_focus: >
+        Developed a Chrome extension using JavaScript and DOM scraping techniques
+        to aggregate real-time credit card offers across 8 major bank portals,
+        with local-first architecture and CSV/JSON export capabilities.
+      entrepreneurial_focus: >
+        Launched Reward Maximizer, a fintech Chrome extension targeting the
+        credit card optimization community. Built end-to-end from ideation
+        through Chrome Web Store submission, with affiliate revenue model and
+        premium feature roadmap.
+
+  - id: "job-search-agents"
+    name: "Job Search Agents"
+    status: "In Development"
+    description: >
+      Multi-agent AI toolkit for job search optimization, including automated
+      resume tailoring based on job descriptions and LinkedIn connection discovery.
+    tech_stack: ["Python", "Claude API", "YAML", "python-docx"]
+    components:
+      - name: "Resume Tailorer Agent"
+        description: >
+          Takes a job description and an experience bank (YAML), extracts keywords,
+          matches against existing experience, and generates a keyword-optimized
+          resume while maintaining truthfulness constraints.
+      - name: "LinkedIn Connection Finder Agent"
+        description: >
+          Identifies relevant connections at target companies using structured
+          search and ranking logic.
+    skills: ["python", "llm", "ai agents", "nlp", "automation", "product development", "yaml", "document generation"]
+    variations:
+      ai_focus: >
+        Building multi-agent AI system for job search optimization using Claude API,
+        including an automated resume tailoring agent that matches experience to
+        job descriptions and generates keyword-optimized resumes.
+      product_focus: >
+        Developing Job Search Agents, an AI-powered toolkit that automates resume
+        customization and professional networking, using structured data (YAML
+        experience bank) and LLM-based matching to optimize job applications.
+      technical_focus: >
+        Architecting a Python-based multi-agent system leveraging Claude API for
+        NLP tasks including keyword extraction, semantic matching, and automated
+        document generation (python-docx) for resume optimization.

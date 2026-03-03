@@ -1,0 +1,49 @@
+Job Title: Senior Data Scientist
+Company: Acme Analytics Corp
+Location: San Francisco, CA
+Employment Type: Full-time
+
+About Acme Analytics Corp
+
+Acme Analytics Corp is a leading ad tech company that helps brands optimize their advertising spend through machine learning and data science. We're looking for a Senior Data Scientist to join our growing team.
+
+About the Role
+
+As a Senior Data Scientist, you will design and deploy machine learning models to optimize revenue and ad performance. You'll work cross-functionally with product, engineering, and marketing teams to deliver data-driven insights.
+
+What You'll Do
+
+- Design and build predictive models for customer lifetime value and churn prediction
+- Develop audience segmentation and targeting strategies using ML algorithms
+- Build and maintain dashboards to track campaign performance and KPIs
+- Lead A/B testing and experimentation to optimize ad campaigns
+- Partner with engineering to deploy models into production
+- Present findings and recommendations to senior leadership
+- Mentor junior data scientists on the team
+
+Required Skills & Qualifications
+
+- 5+ years of experience in data science or machine learning
+- MS or PhD in Computer Science, Statistics, or related field
+- Strong proficiency in Python and SQL
+- Experience with machine learning frameworks (Scikit-learn, XGBoost, CatBoost)
+- Expertise in statistical modeling, A/B testing, and experimentation
+- Experience with customer segmentation and predictive modeling
+- Strong stakeholder management and communication skills
+- Experience with data visualization tools (Power BI, Tableau)
+
+Preferred Skills
+
+- Experience with NLP and text analytics
+- Familiarity with cloud platforms (AWS, GCP)
+- Experience in ad tech or digital marketing domain
+- Knowledge of CRM tools (Eloqua, Salesforce)
+- Experience with Spark or big data technologies
+
+Soft Skills
+
+- Cross-functional collaboration
+- Leadership and mentoring
+- Data storytelling
+- Strategic thinking
+- Problem solving
